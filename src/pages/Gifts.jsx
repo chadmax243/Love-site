@@ -98,11 +98,11 @@ export default function Gifts({ opened = [], onOpenGift }) {
 
       <CuteCharacter mood="happy" arms size={96} />
 
-      <h1 className="script">Happy Birthdayyy Shanthaa.. 💖</h1>
+      <h1 className="script">You passed the love test</h1>
 
       <p className="subtitle">
         {allOpened
-          ? "You opened everything "
+          ? "You opened everything 💖"
           : "Your surprises are waiting for you"}
       </p>
 

@@ -1,19 +1,19 @@
 import { useEffect, useState } from "react";
 import "./Letter.css";
 
-const LETTER_TEXT = `Happy Birthday to my bestest best friend! 😚❤️🥹
+const LETTER_TEXT = `Happy Birthday ammaaaaaaaaaaaaaaaaaa😚💋.
+You are not just my girlfriend, you are so much more than that.
+You guide me when I’m lost, you teach me when I don’t know what to do, 
+and you care for me in a way that makes me feel so lucky to have you in my life. 🥹🫂🫂.
+Sometimes you take care of me like a mother, teach me like a father, 
+and love me like the most precious person in your life😚🫂Whenever I’m with you, I feel like I don’t have to worry about anything because you take care of everything. 
+You make me feel safe, understood, and loved. 🥹🫂I know I may not always say it, but I notice every little thing you do for me. Your care, your guidance, your patience, your scolding, your love everything means more to me than I can explain.On your birthday,
+ I just want to say thank you for being YOU. Thank you for coming into my life and making it better🫂I promise I’ll always try to make you smile, 
+ take care of you, stand beside you, and love you as much as I can 🫂And remember… you may take responsibility for me when I’m with you,
+  but my heart has already taken responsibility for loving you forever amma 😚😚😚🫂`;
 
-I still remember the day we met in 6th standard. I never thought that one day you would become such an important part of my life.
-
-You are the one who understands my feelings without me saying anything. You always support me, motivate me and correct me whenever I'm wrong. You know how to make me feel better even when I don't say what's bothering me.
-
-I'm so lucky to have you in my life. Thank you for being so sweet, caring and understanding. I may not tell you every day, but I love you so much and you mean a lot to me.
-
-I wish you all the happiness in the world. I hope we stay best friends forever. No matter what happens, you'll always have a special place in my heart.
-
-Love you so muchhh! ❤️🫂`;
-
-const CLOSING_LINE = "Love you bestiee..";
+const CLOSING_LINE =
+  "And if I could choose all over again, I'd still choose you.";
 
 export default function Letter({ onNext, onRestart }) {
   const [typedText, setTypedText] = useState("");
@@ -89,7 +89,7 @@ export default function Letter({ onNext, onRestart }) {
             <p className="letter-signature">
               Forever yours,
               <br />
-              <span>Dhanya </span>
+              <span>Unikkanna ♡</span>
             </p>
 
             <div className="letter-actions">

@@ -24,7 +24,7 @@ export default function LoveTest({ love, setLove, onNext }) {
     <section className="card">
       <CuteCharacter mood={mood} size={110} />
 
-      <h1 className="script">How much do you like me?</h1>
+      <h1 className="script">How much do you love me?</h1>
 
       <LoveMeter value={love} />
 
